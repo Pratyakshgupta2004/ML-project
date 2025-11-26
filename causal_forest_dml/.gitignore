@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Data files
+*.csv
+*.xlsx
+causal_forest_dataset.csv
+causal_forest_dml_results.csv
+
+# Results
+*.png
+*.pdf
+causal_forest_dml_results.png
+causal_forest_summary_page.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.pyenv.cfg
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large files
+*.pkl
+*.h5
